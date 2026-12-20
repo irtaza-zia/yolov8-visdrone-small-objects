@@ -173,6 +173,8 @@ GPU training is not bit-exact, so a rerun can give slightly different numbers.
      pip install ultralytics
      python realtime_demo.py --weights best.pt --source 0 --seconds 20 --out demo_webcam.mp4
    (--source can also be a video file or an rtsp:// camera stream)
+   demo_video.mp4 was made with:
+     python realtime_demo.py --weights best.pt --source drone_clip.mp4 --seconds 20 --imgsz 1024 --out demo_video.mp4
 
 
 8. FILES
@@ -181,7 +183,11 @@ training_config_args.yaml      full Ultralytics training configuration
 training_log_results.csv       per-epoch losses and validation metrics
 visdrone.yaml                  dataset configuration
 realtime_demo.py               real-time detection script with FPS overlay and recording
-demo_video_notebook.mp4        demo produced in the notebook (aerial stream)
+demo_video.mp4                 MAIN DEMO (19.5 s): best.pt run frame by frame on a free drone clip
+                               (Pexels video 8783039, aerial view of an intersection), recorded by
+                               realtime_demo.py on a laptop CPU (about 1.2 FPS, shown on screen);
+                               saved at the clip's 30 fps and downscaled to 720p for GitHub
+demo_video_notebook.mp4        demo produced in the notebook on a Kaggle T4 GPU (VisDrone test-dev frames)
 results/                       comparison tables (csv)
 figures/                       loss curves, comparison graphs, sample detections
 requirements.txt               library versions used
