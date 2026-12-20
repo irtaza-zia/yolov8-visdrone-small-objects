@@ -1,0 +1,11 @@
+,Baseline,Fine-tuned,Change
+Precision,0.649,0.67,0.02
+Recall,0.153,0.538,0.384
+mAP@0.5,0.083,0.39,0.307
+mAP@0.5:0.95,0.049,0.228,0.179
+AP small,0.019,0.126,0.107
+AP medium,0.092,0.341,0.249
+AP large,0.203,0.473,0.269
+Inference time (ms),18.983,19.112,0.129
+Total time per image (ms),23.374,23.044,-0.33
+FPS,42.783,43.395,0.613

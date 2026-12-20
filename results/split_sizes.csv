@@ -1,0 +1,4 @@
+split,folder,images,objects,objects/image (mean),objects/image (max),small %,medium %,large %,ignored regions,image sizes,largest image
+train,VisDrone2019-DET-train,6471,343204,53.0,902,60.5,34.0,5.5,10343,11,2000x1500
+val,VisDrone2019-DET-val,548,38759,70.7,317,68.6,28.7,2.8,1410,3,1920x1080
+test,VisDrone2019-DET-test-dev,1610,75102,46.6,461,67.7,29.1,3.2,2445,6,1920x1080
